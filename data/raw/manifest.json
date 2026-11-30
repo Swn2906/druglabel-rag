@@ -1,0 +1,422 @@
+{
+  "metformin": {
+    "drug": "metformin",
+    "title": "METFORMIN HYDROCHLORIDE (METFORMIN HYDROCHLORIDE) TABLET, FILM COATED METFORMIN HYDROCHLORIDE TABLET, FILM COATED [MARKSANS PHARMA LIMITED]",
+    "setid": "b8004451-7b26-425b-b5ea-cbb1b08e30e3",
+    "spl_version": 17,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b8004451-7b26-425b-b5ea-cbb1b08e30e3",
+    "file": "metformin.pdf",
+    "bytes": 1949011
+  },
+  "sitagliptin": {
+    "drug": "sitagliptin",
+    "title": "SITAGLIPTIN TABLET [ZYDUS LIFESCIENCES LIMITED]",
+    "setid": "0f3234b2-806e-4fab-99f5-b7d15177565b",
+    "spl_version": 1,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f3234b2-806e-4fab-99f5-b7d15177565b",
+    "file": "sitagliptin.pdf",
+    "bytes": 416547
+  },
+  "empagliflozin": {
+    "drug": "empagliflozin",
+    "title": "JARDIANCE (EMPAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+    "setid": "942a82a4-cbbd-4e44-9965-8d03f767912b",
+    "spl_version": 12,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942a82a4-cbbd-4e44-9965-8d03f767912b",
+    "file": "empagliflozin.pdf",
+    "bytes": 1093876
+  },
+  "insulin_glargine": {
+    "drug": "insulin glargine",
+    "title": "INSULIN GLARGINE-ALDY INJECTION, SOLUTION [LANEXA BIOLOGICS, LLC]",
+    "setid": "536a4b0a-4b7c-2d23-e063-6294a90a7b7c",
+    "spl_version": 5,
+    "published_date": "Oct 20, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=536a4b0a-4b7c-2d23-e063-6294a90a7b7c",
+    "file": "insulin_glargine.pdf",
+    "bytes": 826441
+  },
+  "lisinopril": {
+    "drug": "lisinopril",
+    "title": "LISINOPRIL TABLET [QPHARMA, INC.]",
+    "setid": "e56f3738-3103-3ba4-e053-2a95a90aebb4",
+    "spl_version": 5,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e56f3738-3103-3ba4-e053-2a95a90aebb4",
+    "file": "lisinopril.pdf",
+    "bytes": 250553
+  },
+  "losartan": {
+    "drug": "losartan",
+    "title": "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "setid": "df4f55f0-fb11-4f6f-a7ed-127b50f955fc",
+    "spl_version": 12,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df4f55f0-fb11-4f6f-a7ed-127b50f955fc",
+    "file": "losartan.pdf",
+    "bytes": 522064
+  },
+  "amlodipine": {
+    "drug": "amlodipine",
+    "title": "AMLODIPINE BESYLATE TABLET [REMEDYREPACK INC.]",
+    "setid": "3e0fbf93-cc64-4fa5-b586-c2020614c884",
+    "spl_version": 3,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e0fbf93-cc64-4fa5-b586-c2020614c884",
+    "file": "amlodipine.pdf",
+    "bytes": 377226
+  },
+  "metoprolol_succinate": {
+    "drug": "metoprolol succinate",
+    "title": "METOPROLOL SUCCINATE (METOPROLOL SUCCINATE) TABLET, FILM COATED, EXTENDED RELEASE [A-S MEDICATION SOLUTIONS]",
+    "setid": "9526ac20-68f5-49d4-8f46-8b26df0771f3",
+    "spl_version": 3,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9526ac20-68f5-49d4-8f46-8b26df0771f3",
+    "file": "metoprolol_succinate.pdf",
+    "bytes": 218240
+  },
+  "hydrochlorothiazide": {
+    "drug": "hydrochlorothiazide",
+    "title": "HYDROCHLOROTHIAZIDE TABLET [QPHARMA INC]",
+    "setid": "f795db5e-d5ef-4a20-e053-6394a90a7fda",
+    "spl_version": 5,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f795db5e-d5ef-4a20-e053-6394a90a7fda",
+    "file": "hydrochlorothiazide.pdf",
+    "bytes": 145635
+  },
+  "furosemide": {
+    "drug": "furosemide",
+    "title": "FUROSEMIDE (FUROSEMIDE) TABLET [REMEDYREPACK INC.]",
+    "setid": "12719d48-49b8-422d-a7ae-9e3a29adbb50",
+    "spl_version": 1,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12719d48-49b8-422d-a7ae-9e3a29adbb50",
+    "file": "furosemide.pdf",
+    "bytes": 152931
+  },
+  "atorvastatin": {
+    "drug": "atorvastatin",
+    "title": "ATORVASTATIN CALCIUM (ATORVASTATIN CALCIUM) TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "setid": "342a97ab-fb8f-404f-9e77-b868a368f6cb",
+    "spl_version": 1,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=342a97ab-fb8f-404f-9e77-b868a368f6cb",
+    "file": "atorvastatin.pdf",
+    "bytes": 345226
+  },
+  "rosuvastatin": {
+    "drug": "rosuvastatin",
+    "title": "ROSUVASTATIN CALCIUM TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+    "setid": "3dd06868-6b71-4ddd-bc9c-57e1cf6656a5",
+    "spl_version": 10,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3dd06868-6b71-4ddd-bc9c-57e1cf6656a5",
+    "file": "rosuvastatin.pdf",
+    "bytes": 619683
+  },
+  "warfarin": {
+    "drug": "warfarin",
+    "title": "WARFARIN SODIUM TABLET [REMEDYREPACK INC.]",
+    "setid": "73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+    "spl_version": 3,
+    "published_date": "Nov 12, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+    "file": "warfarin.pdf",
+    "bytes": 337223
+  },
+  "apixaban": {
+    "drug": "apixaban",
+    "title": "APIXABAN TABLET, FILM COATED [AMNEAL PHARMACEUTICALS OF NEW YORK LLC]",
+    "setid": "19a60552-374d-4b8b-a8ce-ceae252ea5ba",
+    "spl_version": 16,
+    "published_date": "Feb 24, 2025",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a60552-374d-4b8b-a8ce-ceae252ea5ba",
+    "file": "apixaban.pdf",
+    "bytes": 802811
+  },
+  "clopidogrel": {
+    "drug": "clopidogrel",
+    "title": "CLOPIDOGREL (CLOPIDOGREL BISULFATE) TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+    "setid": "4cd07a3c-9673-4aa0-b76a-d79df2399ee1",
+    "spl_version": 11,
+    "published_date": "Nov 19, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cd07a3c-9673-4aa0-b76a-d79df2399ee1",
+    "file": "clopidogrel.pdf",
+    "bytes": 846302
+  },
+  "levothyroxine": {
+    "drug": "levothyroxine",
+    "title": "LEVOTHYROXINE SODIUM INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ZYDUS PHARMACEUTICALS USA INC.]",
+    "setid": "bf8a952c-f05b-4814-b55a-ed04be015269",
+    "spl_version": 5,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf8a952c-f05b-4814-b55a-ed04be015269",
+    "file": "levothyroxine.pdf",
+    "bytes": 839721
+  },
+  "omeprazole": {
+    "drug": "omeprazole",
+    "title": "OMEPRAZOLE CAPSULE, DELAYED RELEASE [MAJOR PHARMACEUTICALS]",
+    "setid": "afda9d2c-b141-4c32-a5b4-e850974b30a3",
+    "spl_version": 7,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afda9d2c-b141-4c32-a5b4-e850974b30a3",
+    "file": "omeprazole.pdf",
+    "bytes": 390090
+  },
+  "pantoprazole": {
+    "drug": "pantoprazole",
+    "title": "PANTOPRAZOLE SODIUM TABLET, DELAYED RELEASE [QPHARMA INC]",
+    "setid": "fbd035d0-529c-6033-e053-6294a90abf07",
+    "spl_version": 4,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd035d0-529c-6033-e053-6294a90abf07",
+    "file": "pantoprazole.pdf",
+    "bytes": 341942
+  },
+  "sertraline": {
+    "drug": "sertraline",
+    "title": "SERTRALINE HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "setid": "cac718b8-64bc-4aca-9b22-f2b00077bd41",
+    "spl_version": 6,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cac718b8-64bc-4aca-9b22-f2b00077bd41",
+    "file": "sertraline.pdf",
+    "bytes": 659983
+  },
+  "escitalopram": {
+    "drug": "escitalopram",
+    "title": "ESCITALOPRAM TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
+    "setid": "de803217-6d32-4ef8-afe7-02462f37bf0c",
+    "spl_version": 3,
+    "published_date": "Nov 18, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de803217-6d32-4ef8-afe7-02462f37bf0c",
+    "file": "escitalopram.pdf",
+    "bytes": 414820
+  },
+  "fluoxetine": {
+    "drug": "fluoxetine",
+    "title": "FLUOXETINE SOLUTION [SOLIS PHARMACEUTICALS INC.]",
+    "setid": "60264e51-23c9-24a4-e063-6394a90aa302",
+    "spl_version": 1,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60264e51-23c9-24a4-e063-6394a90aa302",
+    "file": "fluoxetine.pdf",
+    "bytes": 607954
+  },
+  "bupropion": {
+    "drug": "bupropion",
+    "title": "BUPROPION HYDROCHLORIDE TABLET, FILM COATED [PD-RX PHARMACEUTICALS, INC.]",
+    "setid": "867d3876-6974-4e89-bc45-9e60e84b401c",
+    "spl_version": 19,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=867d3876-6974-4e89-bc45-9e60e84b401c",
+    "file": "bupropion.pdf",
+    "bytes": 318081
+  },
+  "quetiapine": {
+    "drug": "quetiapine",
+    "title": "QUETIAPINE FUMARATE (QUETIAPINE FUMARATE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "setid": "bc7e6e7d-0cf4-4739-8373-9449cbcdc2da",
+    "spl_version": 1,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc7e6e7d-0cf4-4739-8373-9449cbcdc2da",
+    "file": "quetiapine.pdf",
+    "bytes": 488924
+  },
+  "aripiprazole": {
+    "drug": "aripiprazole",
+    "title": "ARIPIPRAZOLE TABLET [REMEDYREPACK INC.]",
+    "setid": "a280fe6a-18c7-48d1-bbfb-b6d7c7b58cf3",
+    "spl_version": 1,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a280fe6a-18c7-48d1-bbfb-b6d7c7b58cf3",
+    "file": "aripiprazole.pdf",
+    "bytes": 812023
+  },
+  "lithium_carbonate": {
+    "drug": "lithium carbonate",
+    "title": "LITHIUM CARBONATE CAPSULE [REMEDYREPACK INC.]",
+    "setid": "0daf09f8-d884-439d-aa5e-00d445edc38f",
+    "spl_version": 10,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0daf09f8-d884-439d-aa5e-00d445edc38f",
+    "file": "lithium_carbonate.pdf",
+    "bytes": 230674
+  },
+  "lamotrigine": {
+    "drug": "lamotrigine",
+    "title": "LAMOTRIGINE TABLET [REMEDYREPACK INC.]",
+    "setid": "243a427f-8526-415f-b8d0-6b7f6d39d758",
+    "spl_version": 7,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=243a427f-8526-415f-b8d0-6b7f6d39d758",
+    "file": "lamotrigine.pdf",
+    "bytes": 600974
+  },
+  "levetiracetam": {
+    "drug": "levetiracetam",
+    "title": "LEVETIRACETAM TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "setid": "76a45802-08fa-4a3a-868a-3fac7aa22eb4",
+    "spl_version": 9,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76a45802-08fa-4a3a-868a-3fac7aa22eb4",
+    "file": "levetiracetam.pdf",
+    "bytes": 519063
+  },
+  "gabapentin": {
+    "drug": "gabapentin",
+    "title": "GABAPENTIN CAPSULE [BRYANT RANCH PREPACK]",
+    "setid": "2ac0622c-440a-49a0-974f-726e6ac72a0e",
+    "spl_version": 107,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ac0622c-440a-49a0-974f-726e6ac72a0e",
+    "file": "gabapentin.pdf",
+    "bytes": 517339
+  },
+  "alprazolam": {
+    "drug": "alprazolam",
+    "title": "ALPRAZOLAM TABLET [PD-RX PHARMACEUTICALS, INC.]",
+    "setid": "7538d0d0-346e-4c3e-8f7a-c1cac8ec8ed3",
+    "spl_version": 22,
+    "published_date": "Nov 19, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7538d0d0-346e-4c3e-8f7a-c1cac8ec8ed3",
+    "file": "alprazolam.pdf",
+    "bytes": 377410
+  },
+  "zolpidem": {
+    "drug": "zolpidem",
+    "title": "ZOLPIDEM TARTRATE TABLET [BRYANT RANCH PREPACK]",
+    "setid": "3bbc3c35-2811-4a67-9dcc-5eed38ef8b52",
+    "spl_version": 16,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bbc3c35-2811-4a67-9dcc-5eed38ef8b52",
+    "file": "zolpidem.pdf",
+    "bytes": 336553
+  },
+  "tramadol": {
+    "drug": "tramadol",
+    "title": "TRAMADOL HYDROCHLORIDE TABLET, COATED [REMEDYREPACK INC.]",
+    "setid": "9f0e33bd-65f8-446a-886f-e7e16a142ce5",
+    "spl_version": 4,
+    "published_date": "Nov 18, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f0e33bd-65f8-446a-886f-e7e16a142ce5",
+    "file": "tramadol.pdf",
+    "bytes": 680265
+  },
+  "oxycodone": {
+    "drug": "oxycodone",
+    "title": "OXYCODONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+    "setid": "aa7ac2bf-d9ed-445d-b394-4d3fe39780ca",
+    "spl_version": 11,
+    "published_date": "Nov 09, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa7ac2bf-d9ed-445d-b394-4d3fe39780ca",
+    "file": "oxycodone.pdf",
+    "bytes": 1135445
+  },
+  "amoxicillin": {
+    "drug": "amoxicillin",
+    "title": "AMOXICILLIN CAPSULE AMOXICILLIN TABLET, FILM COATED AMOXICILLIN POWDER, FOR SUSPENSION [SANDOZ INC]",
+    "setid": "13bd4214-9b7f-425b-af5f-fc1ddc678230",
+    "spl_version": 27,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13bd4214-9b7f-425b-af5f-fc1ddc678230",
+    "file": "amoxicillin.pdf",
+    "bytes": 1022486
+  },
+  "azithromycin": {
+    "drug": "azithromycin",
+    "title": "AZITHROMYCIN TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+    "setid": "a81212ef-76b6-4bd7-8706-3d2b05ee34f9",
+    "spl_version": 7,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a81212ef-76b6-4bd7-8706-3d2b05ee34f9",
+    "file": "azithromycin.pdf",
+    "bytes": 419232
+  },
+  "ciprofloxacin": {
+    "drug": "ciprofloxacin",
+    "title": "CIPROFLOXACIN TABLET, FILM COATED [QPHARMA, INC.]",
+    "setid": "4149d980-a6cd-c06d-e063-6394a90a47a1",
+    "spl_version": 2,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4149d980-a6cd-c06d-e063-6394a90a47a1",
+    "file": "ciprofloxacin.pdf",
+    "bytes": 626318
+  },
+  "doxycycline": {
+    "drug": "doxycycline",
+    "title": "DOXYCYCLINE HYCLATE TABLET, COATED [QPHARMA, INC.]",
+    "setid": "fbd0a22f-b365-c0a2-e053-6394a90a1e07",
+    "spl_version": 7,
+    "published_date": "Nov 26, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd0a22f-b365-c0a2-e053-6394a90a1e07",
+    "file": "doxycycline.pdf",
+    "bytes": 217401
+  },
+  "prednisone": {
+    "drug": "prednisone",
+    "title": "PREDNISONE TABLET [NUCARE PHARMACEUTICALS,INC.]",
+    "setid": "1b42449a-2be8-e4fb-e063-6394a90aff98",
+    "spl_version": 6,
+    "published_date": "Nov 27, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b42449a-2be8-e4fb-e063-6394a90aff98",
+    "file": "prednisone.pdf",
+    "bytes": 441157
+  },
+  "methotrexate": {
+    "drug": "methotrexate",
+    "title": "METHOTREXATE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HIKMA PHARMACEUTICALS USA INC.]",
+    "setid": "8593f7fc-eabe-44ae-bb05-b3d7d408e4f7",
+    "spl_version": 4,
+    "published_date": "Nov 25, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8593f7fc-eabe-44ae-bb05-b3d7d408e4f7",
+    "file": "methotrexate.pdf",
+    "bytes": 456193
+  },
+  "allopurinol": {
+    "drug": "allopurinol",
+    "title": "ALLOPURINOL TABLET [REMEDYREPACK INC.]",
+    "setid": "1d6f87e7-3f3a-4d51-bc15-e5e3d74f34a0",
+    "spl_version": 1,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d6f87e7-3f3a-4d51-bc15-e5e3d74f34a0",
+    "file": "allopurinol.pdf",
+    "bytes": 197791
+  },
+  "montelukast": {
+    "drug": "montelukast",
+    "title": "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+    "setid": "a4dc63cf-8145-42f4-9437-93b414d2aed4",
+    "spl_version": 6,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4dc63cf-8145-42f4-9437-93b414d2aed4",
+    "file": "montelukast.pdf",
+    "bytes": 303000
+  },
+  "tamsulosin": {
+    "drug": "tamsulosin",
+    "title": "TAMSULOSIN HYDROCHLORIDE CAPSULE [REMEDYREPACK INC.]",
+    "setid": "b30e2bde-b20e-4899-a100-f44170d8165b",
+    "spl_version": 20,
+    "published_date": "Nov 23, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b30e2bde-b20e-4899-a100-f44170d8165b",
+    "file": "tamsulosin.pdf",
+    "bytes": 944820
+  },
+  "sildenafil": {
+    "drug": "sildenafil",
+    "title": "SILDENAFIL TABLET, FILM COATED [NUCARE PHARMACEUTICALS, INC.]",
+    "setid": "5fa4920c-ec29-b879-e063-6294a90adcad",
+    "spl_version": 1,
+    "published_date": "Nov 09, 2026",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fa4920c-ec29-b879-e063-6294a90adcad",
+    "file": "sildenafil.pdf",
+    "bytes": 722757
+  }
+}

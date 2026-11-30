@@ -1,0 +1,74 @@
+{
+  "dense": {
+    "all": {
+      "faithfulness": 0.9279761904761905,
+      "answer_relevancy": 0.8943319284517187,
+      "context_precision": 0.9343223905418757,
+      "context_recall": 0.9924242424242424,
+      "section_hit@5": 0.9318181818181818,
+      "section_MRR": 0.7970959595959596,
+      "false_refusal": 0.022727272727272728,
+      "refusal_acc": 0.9230769230769231,
+      "n": 132
+    },
+    "verified": {
+      "faithfulness": NaN,
+      "answer_relevancy": NaN,
+      "context_precision": NaN,
+      "context_recall": NaN,
+      "section_hit@5": NaN,
+      "section_MRR": NaN,
+      "false_refusal": NaN,
+      "refusal_acc": NaN,
+      "n": 0
+    }
+  },
+  "hybrid": {
+    "all": {
+      "faithfulness": 0.9363715277777778,
+      "answer_relevancy": 0.8879457704711408,
+      "context_precision": 0.9393728955933041,
+      "context_recall": 0.9962121212121212,
+      "section_hit@5": 0.9242424242424242,
+      "section_MRR": 0.7483585858585858,
+      "false_refusal": 0.015151515151515152,
+      "refusal_acc": 0.8461538461538461,
+      "n": 132
+    },
+    "verified": {
+      "faithfulness": NaN,
+      "answer_relevancy": NaN,
+      "context_precision": NaN,
+      "context_recall": NaN,
+      "section_hit@5": NaN,
+      "section_MRR": NaN,
+      "false_refusal": NaN,
+      "refusal_acc": NaN,
+      "n": 0
+    }
+  },
+  "hybrid_rerank": {
+    "all": {
+      "faithfulness": 0.9332395950506187,
+      "answer_relevancy": 0.9019798336056579,
+      "context_precision": 0.9562710437430211,
+      "context_recall": 1.0,
+      "section_hit@5": 0.9772727272727273,
+      "section_MRR": 0.8119949494949495,
+      "false_refusal": 0.030303030303030304,
+      "refusal_acc": 0.8461538461538461,
+      "n": 132
+    },
+    "verified": {
+      "faithfulness": NaN,
+      "answer_relevancy": NaN,
+      "context_precision": NaN,
+      "context_recall": NaN,
+      "section_hit@5": NaN,
+      "section_MRR": NaN,
+      "false_refusal": NaN,
+      "refusal_acc": NaN,
+      "n": 0
+    }
+  }
+}

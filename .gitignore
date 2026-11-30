@@ -1,0 +1,8 @@
+data/raw/*.pdf
+data/processed/
+data/index/
+data/eval/runs/
+.venv/
+__pycache__/
+*.log
+.ipynb_checkpoints/

@@ -1,0 +1,44 @@
+# One generic drug name per line. Chosen to span drug classes so that
+# questions cover dosing, interactions, boxed warnings, renal/hepatic adjustment, etc.
+metformin
+sitagliptin
+empagliflozin
+insulin glargine
+lisinopril
+losartan
+amlodipine
+metoprolol succinate
+hydrochlorothiazide
+furosemide
+atorvastatin
+rosuvastatin
+warfarin
+apixaban
+clopidogrel
+levothyroxine
+omeprazole
+pantoprazole
+sertraline
+escitalopram
+fluoxetine
+bupropion
+quetiapine
+aripiprazole
+lithium carbonate
+lamotrigine
+levetiracetam
+gabapentin
+alprazolam
+zolpidem
+tramadol
+oxycodone
+amoxicillin
+azithromycin
+ciprofloxacin
+doxycycline
+prednisone
+methotrexate
+allopurinol
+montelukast
+tamsulosin
+sildenafil
