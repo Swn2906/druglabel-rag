@@ -1,3 +1,23 @@
-# Step 1: data acquisition
+# Install vLLM FIRST (it pins its own PyTorch), restart the runtime, then:
+#   pip install -r requirements.txt
+# Tested with vllm==0.34.0 on a Colab T4 (Python 3.13).
+#
+# Note: ragas pulls `datasets`, which may downgrade huggingface-hub below what
+# vLLM needs. Start any vLLM process (generator or judge server) before
+# installing ragas, or reinstall `huggingface_hub>=2.0.0` afterwards.
+
+# data + parsing
 requests>=2.31
 tqdm>=4.66
+pymupdf>=1.24            # `import pymupdf`, page.find_tables()
+
+# retrieval
+numpy>=1.26
+faiss-cpu>=1.8
+rank_bm25>=0.2.2
+sentence-transformers>=4.0   # CrossEncoder(model_kwargs=...) for the fp16 reranker
+
+# evaluation (judge served by vLLM's OpenAI-compatible API)
+openai>=1.0
+instructor>=1.0
+ragas>=0.4.4,<0.5        # uses ragas.metrics.collections + llm_factory (0.4 API)
